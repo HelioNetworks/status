@@ -89,17 +89,17 @@
     "url": "$TOMMY_UPTIME",
     "icon": "https://raw.githubusercontent.com/HelioNetworks/status/master/assets/tommy.ico",
     "slug": "tommy",
-    "status": "down",
+    "status": "up",
     "uptime": "99.95%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
     "time": 762,
-    "timeDay": 158,
+    "timeDay": 145,
     "timeWeek": 128,
-    "timeMonth": 1677,
-    "timeYear": 745,
+    "timeMonth": 1622,
+    "timeYear": 744,
     "dailyMinutesDown": {
       "2025-12-20": 1,
       "2025-12-21": 1,
@@ -166,7 +166,7 @@
       "2026-10-02": 1,
       "2026-10-08": 1,
       "2026-11-22": 1,
-      "2026-12-18": 0
+      "2026-12-18": 1
     }
   },
   {
