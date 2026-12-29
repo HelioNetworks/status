@@ -1,7 +1,7 @@
 url: $JOHNNY_UPTIME
-status: up
-code: 200
-responseTime: 136
-lastUpdated: 2026-12-28T23:02:08.890Z
+status: down
+code: 502
+responseTime: 114
+lastUpdated: 2026-12-29T09:50:47.159Z
 startTime: 2023-10-27T23:10:41.803Z
 generator: Upptime <https://github.com/upptime/upptime>
