@@ -166,14 +166,14 @@
     "url": "$JOHNNY_UPTIME",
     "icon": "https://raw.githubusercontent.com/HelioNetworks/status/master/assets/johnny.ico",
     "slug": "johnny",
-    "status": "down",
+    "status": "up",
     "uptime": "98.62%",
-    "uptimeDay": "99.98%",
+    "uptimeDay": "99.92%",
     "uptimeWeek": "99.94%",
     "uptimeMonth": "99.65%",
     "uptimeYear": "95.60%",
     "time": 720,
-    "timeDay": 118,
+    "timeDay": 120,
     "timeWeek": 128,
     "timeMonth": 132,
     "timeYear": 693,
@@ -241,7 +241,7 @@
       "2026-12-27": 1,
       "2026-12-28": 1,
       "2026-12-29": 2,
-      "2026-12-31": 0
+      "2026-12-31": 1
     }
   },
   {
